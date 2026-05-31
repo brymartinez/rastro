@@ -1,0 +1,9 @@
+{
+  "name": "rastro",
+  "private": true,
+  "packageManager": "pnpm@10",
+  "scripts": {
+    "build": "echo \"No build configured yet\"",
+    "test": "echo \"No tests configured yet\""
+  }
+}
